@@ -1,7 +1,7 @@
 import Card from '../../../components/Card';
 import Glance from '../../../components/Glance';
 import ProductImage from '../../../components/ProductImage';
-import { guides, guideMap, guidesIn, SITE } from '../../../lib/data';
+import { guides, guideMap, guidesIn, usedKeys, SITE } from '../../../lib/data';
 import { date } from '../../../lib/format';
 
 export const dynamicParams = false;
@@ -16,7 +16,7 @@ export async function generateMetadata({ params }) {
 export default async function Guide({ params }) {
   const { slug } = await params; const g = guideMap[slug];
   const more = guidesIn(g.category).filter(x => x.slug !== g.slug).slice(0, 3);
-  const keys = (g.spec_keys || []).slice(0, 3);
+  const keys = usedKeys(g);
   const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.dek, datePublished: g.date,
     image: `${SITE.url}${g.image}`, publisher: { '@type': 'Organization', name: 'Solar Tools & Gadgets' },
     mainEntity: { '@type': 'ItemList', itemListElement: g.picks.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name })) } };

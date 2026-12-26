@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       guides:
-        description: "Wie viele neue Guides schreiben"
+        description: "Wie viele neue Guides schreiben (0 = nur bestehende Guides ergänzen)"
         default: "1"
       auffrischen:
         description: "Bestehende Guides: Produkte ohne Amazon-Link durch Amazon-Produkte ersetzen"
@@ -56,6 +56,11 @@ jobs:
       - name: Guides schreiben
         working-directory: pipeline
         run: python3 build_guide.py --count "${{ inputs.guides || '1' }}" ${{ inputs.auffrischen && '--refresh' || '' }}
+
+      - name: Spec-Werte aus den Amazon-Produktseiten ergänzen
+        working-directory: pipeline
+        continue-on-error: true
+        run: python3 fill_specs.py
 
       - name: Titelfotos erzeugen
         working-directory: pipeline

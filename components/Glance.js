@@ -1,6 +1,8 @@
+import { usedKeys } from '../lib/data';
+
 // Comparison table: one row per pick, columns = the guide's key specs.
 export default function Glance({ g, compact }) {
-  const keys = (g.spec_keys || []).slice(0, compact ? 1 : 3);
+  const keys = usedKeys(g).slice(0, compact ? 1 : 3);
   const val = (p, k) => (p.specs || []).find(s => s.k === k)?.v || '—';
   return (
     <div className="scroll"><table className="spec">
