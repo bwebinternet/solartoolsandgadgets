@@ -11,7 +11,7 @@ Environment: ANTHROPIC_API_KEY, SERPAPI_KEY
 """
 import argparse, json, os, re
 import requests
-from common import SITE_FILE, MODEL_EXTRACT, load, save, claude, parse_json
+from common import SITE_FILE, MODEL_EXTRACT, load, save, claude, parse_json, tidy_spec
 
 PROMPT = """Read the product information below and fill in these spec fields: {keys}.
 Reply with JSON only: {{"<field>": "value with unit" or null}}.
@@ -71,7 +71,7 @@ def main():
             for k in keys:
                 v = vals.get(k)
                 if k not in old and v not in (None, "", "null"):
-                    old[k] = str(v).strip()[:24]
+                    old[k] = tidy_spec(v)
             p["specs"] = [{"k": k, "v": old[k]} for k in keys if k in old]
             filled += 1
             print(f"  {g['slug']}: {p['name'][:40]} → {p['specs']}")

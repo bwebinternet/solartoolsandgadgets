@@ -91,7 +91,7 @@
       },
       {
        "k": "Weight",
-       "v": "9.3 ounces"
+       "v": "9.3 oz"
       }
      ],
      "specs_checked": true
@@ -135,7 +135,7 @@
       },
       {
        "k": "Weight",
-       "v": "1.5 pounds"
+       "v": "1.5 lb"
       }
      ],
      "specs_checked": true
@@ -159,7 +159,7 @@
       },
       {
        "k": "Weight",
-       "v": "1.47 pounds"
+       "v": "1.47 lb"
       }
      ],
      "specs_checked": true
@@ -183,7 +183,7 @@
       },
       {
        "k": "Weight",
-       "v": "1.48 pounds"
+       "v": "1.48 lb"
       }
      ],
      "specs_checked": true
@@ -227,7 +227,7 @@
       },
       {
        "k": "Weight",
-       "v": "1 pounds"
+       "v": "1 lb"
       }
      ],
      "specs_checked": true
@@ -251,7 +251,7 @@
       },
       {
        "k": "Weight",
-       "v": "7.8 ounces"
+       "v": "7.8 oz"
       }
      ],
      "specs_checked": true
@@ -354,7 +354,7 @@
       },
       {
        "k": "Runtime",
-       "v": "6-20 hours"
+       "v": "6-20 h"
       }
      ],
      "specs_checked": true
@@ -425,11 +425,11 @@
      "specs": [
       {
        "k": "Capacity",
-       "v": "1024Wh"
+       "v": "1,024 Wh"
       },
       {
        "k": "AC output",
-       "v": "1,500W"
+       "v": "1,500 W"
       }
      ],
      "specs_checked": true
@@ -449,15 +449,15 @@
      "specs": [
       {
        "k": "Capacity",
-       "v": "1024Wh"
+       "v": "1,024 Wh"
       },
       {
        "k": "AC output",
-       "v": "1800W"
+       "v": "1,800 W"
       },
       {
        "k": "Solar input",
-       "v": "500W"
+       "v": "500 W"
       }
      ],
      "specs_checked": true
@@ -477,11 +477,11 @@
      "specs": [
       {
        "k": "Capacity",
-       "v": "292Wh"
+       "v": "292 Wh"
       },
       {
        "k": "AC output",
-       "v": "300 watts"
+       "v": "300 W"
       }
      ],
      "specs_checked": true
@@ -501,11 +501,11 @@
      "specs": [
       {
        "k": "Capacity",
-       "v": "519.48Wh"
+       "v": "519.48 Wh"
       },
       {
        "k": "AC output",
-       "v": "500W (peak 1000W)"
+       "v": "500 W (peak 1,000 W)"
       }
      ],
      "specs_checked": true
@@ -525,11 +525,11 @@
      "specs": [
       {
        "k": "Capacity",
-       "v": "296Wh"
+       "v": "296 Wh"
       },
       {
        "k": "AC output",
-       "v": "300W"
+       "v": "300 W"
       }
      ],
      "specs_checked": true
@@ -549,11 +549,11 @@
      "specs": [
       {
        "k": "AC output",
-       "v": "300W"
+       "v": "300 W"
       },
       {
        "k": "Solar input",
-       "v": "60W panel included"
+       "v": "60 W panel included"
       }
      ],
      "specs_checked": true
@@ -573,11 +573,11 @@
      "specs": [
       {
        "k": "Capacity",
-       "v": "256Wh"
+       "v": "256 Wh"
       },
       {
        "k": "AC output",
-       "v": "300W (peak 600W)"
+       "v": "300 W (peak 600 W)"
       }
      ],
      "specs_checked": true

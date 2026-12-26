@@ -13,7 +13,7 @@ import argparse, datetime as dt, io, json, os, re, sys
 from urllib.parse import urlparse, urlencode, parse_qsl, urlunparse
 import requests
 from PIL import Image
-from common import ROOT, SITE_FILE, DATA, MODEL_WRITE, AMAZON_TAG, load, save, slugify, claude, parse_json
+from common import ROOT, SITE_FILE, DATA, MODEL_WRITE, AMAZON_TAG, load, save, slugify, claude, parse_json, tidy_spec
 
 SERP = "https://serpapi.com/search.json"
 TOPICS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "topics.json")
@@ -156,7 +156,7 @@ def full_size(url):
 def specs_of(note, keys):
     """[{k, v}] in column order; values the model could not find in the data stay out."""
     sp = note.get("specs") or {}
-    return [{"k": k, "v": str(sp[k]).strip()} for k in keys if sp.get(k) not in (None, "", "null")]
+    return [{"k": k, "v": tidy_spec(sp[k])} for k in keys if sp.get(k) not in (None, "", "null")]
 
 
 def save_photo(url, path):

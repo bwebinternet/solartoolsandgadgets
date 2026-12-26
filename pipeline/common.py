@@ -40,3 +40,17 @@ def parse_json(text):
     from json_repair import repair_json
     m = re.search(r"[\[{].*[\]}]", text, re.S)
     return json.loads(repair_json(m.group(0))) if m else None
+
+
+UNITS = [(r"\bwatts?\b", "W"), (r"\bpounds?\b|\blbs\b", "lb"), (r"\bounces?\b", "oz"), (r"\bhours?\b|\bhrs?\b", "h"),
+         (r"\blumens?\b", "lm"), (r"\bmah\b", "mAh"), (r"\bwh\b", "Wh"), (r"\bkg\b", "kg"), (r"\bgrams?\b", "g")]
+
+
+def tidy_spec(v):
+    """One style for spec values: "1,024 Wh", "300 W (peak 600 W)", "1.5 lb", "6-20 h"."""
+    v = str(v).strip()
+    for pat, unit in UNITS:
+        v = re.sub(pat, unit, v, flags=re.I)
+    v = re.sub(r"(\d)\s*(mAh|Wh|W|lb|oz|lm|kg|g|h|V|A|Ah)\b", r"\1 \2", v)
+    v = re.sub(r"\b(\d{4,})\b(?=\s*(mAh|Wh|W|lm|Ah)\b)", lambda m: f"{int(m.group(1)):,}", v)
+    return v[:28]
