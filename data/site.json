@@ -1,0 +1,545 @@
+{
+ "site": {
+  "name": "Solar Tools & Gadgets",
+  "url": "https://solartoolsandgadgets.com",
+  "sample": true,
+  "topics_done": []
+ },
+ "categories": [
+  {
+   "slug": "solar-chargers",
+   "code": "CH",
+   "name": "Solar Chargers",
+   "short": "Chargers",
+   "dek": "Foldable panels and solar power banks that keep phones alive off the grid.",
+   "image": "/img/solar-chargers.jpg"
+  },
+  {
+   "slug": "power-stations",
+   "code": "PS",
+   "name": "Power Stations",
+   "short": "Power Stations",
+   "dek": "Portable batteries and solar generators for camping, RVs and power cuts.",
+   "image": "/img/power-stations.jpg"
+  },
+  {
+   "slug": "solar-lights",
+   "code": "LT",
+   "name": "Solar Lights",
+   "short": "Lights",
+   "dek": "Path, flood, string and security lights that charge themselves.",
+   "image": "/img/solar-lights.jpg"
+  },
+  {
+   "slug": "solar-gadgets",
+   "code": "GD",
+   "name": "Solar Gadgets",
+   "short": "Gadgets",
+   "dek": "Fans, radios, cameras, pumps and other things that run on sunshine.",
+   "image": "/img/solar-gadgets.jpg"
+  },
+  {
+   "slug": "panels-diy",
+   "code": "PV",
+   "name": "Panels & DIY Kits",
+   "short": "Panels & Kits",
+   "dek": "Panels, charge controllers and starter kits for sheds, RVs and balconies.",
+   "image": "/img/panels-diy.jpg"
+  }
+ ],
+ "guides": [
+  {
+   "slug": "best-solar-power-banks-hiking",
+   "title": "Best Solar Power Banks for Hiking, by Trip Length",
+   "dek": "What a 10,000 and a 25,000 mAh bank really give you on the trail, and why the panel on top matters less than you think.",
+   "category": "solar-chargers",
+   "date": "2026-12-26",
+   "image": "/img/solar-chargers.jpg",
+   "image_alt": "Solar charger on a hiking backpack in the Sierra Nevada",
+   "spec_keys": [
+    "Capacity",
+    "Solar input",
+    "Weight"
+   ],
+   "intro": [
+    "Sample intro. Guides on this site start from the numbers: how much a power bank stores, how fast it refills from the sun and what it adds to your pack.",
+    "A built-in panel on a power bank is a trickle, not a charger. For multi-day trips the capacity of the battery decides how many phone charges you get."
+   ],
+   "picks": [
+    {
+     "name": "Sample pick: 20,000 mAh solar power bank",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best overall",
+     "price": "$39",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Capacity",
+       "v": "20,000 mAh"
+      },
+      {
+       "k": "Solar input",
+       "v": "2.5 W"
+      },
+      {
+       "k": "Weight",
+       "v": "430 g"
+      }
+     ]
+    },
+    {
+     "name": "Sample pick: 10,000 mAh slim solar bank",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best ultralight",
+     "price": "$25",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Capacity",
+       "v": "10,000 mAh"
+      },
+      {
+       "k": "Solar input",
+       "v": "1.5 W"
+      },
+      {
+       "k": "Weight",
+       "v": "220 g"
+      }
+     ]
+    },
+    {
+     "name": "Sample pick: 26,800 mAh bank + 21 W panel",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best for multi-day trips",
+     "price": "$89",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Capacity",
+       "v": "26,800 mAh"
+      },
+      {
+       "k": "Solar input",
+       "v": "21 W"
+      },
+      {
+       "k": "Weight",
+       "v": "1.1 kg"
+      }
+     ]
+    },
+    {
+     "name": "Sample pick: 15,000 mAh rugged bank",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best budget",
+     "price": "$22",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Capacity",
+       "v": "15,000 mAh"
+      },
+      {
+       "k": "Solar input",
+       "v": "2 W"
+      },
+      {
+       "k": "Weight",
+       "v": "320 g"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "best-solar-path-lights",
+   "title": "Best Solar Path Lights That Last All Night",
+   "dek": "Lumens, runtime and battery size compared, so the path is still lit at 3 a.m. in November.",
+   "category": "solar-lights",
+   "date": "2026-12-25",
+   "image": "/img/solar-lights.jpg",
+   "image_alt": "Solar path lights along a garden path at dusk",
+   "spec_keys": [
+    "Brightness",
+    "Runtime",
+    "Pack size"
+   ],
+   "intro": [
+    "Sample intro. Most solar path lights die by midnight in winter. The battery and the panel size decide that, not the lumen number on the box."
+   ],
+   "picks": [
+    {
+     "name": "Sample pick: warm white path lights",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best overall",
+     "price": "$46",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Brightness",
+       "v": "50 lm"
+      },
+      {
+       "k": "Runtime",
+       "v": "10 h"
+      },
+      {
+       "k": "Pack size",
+       "v": "8"
+      }
+     ]
+    },
+    {
+     "name": "Sample pick: 200 lm landscape spots",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Brightest",
+     "price": "$59",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Brightness",
+       "v": "200 lm"
+      },
+      {
+       "k": "Runtime",
+       "v": "8 h"
+      },
+      {
+       "k": "Pack size",
+       "v": "4"
+      }
+     ]
+    },
+    {
+     "name": "Sample pick: 12-pack stake lights",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best budget",
+     "price": "$29",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Brightness",
+       "v": "15 lm"
+      },
+      {
+       "k": "Runtime",
+       "v": "8 h"
+      },
+      {
+       "k": "Pack size",
+       "v": "12"
+      }
+     ]
+    },
+    {
+     "name": "Sample pick: lights with remote panel",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best for shady yards",
+     "price": "$54",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Brightness",
+       "v": "40 lm"
+      },
+      {
+       "k": "Runtime",
+       "v": "12 h"
+      },
+      {
+       "k": "Pack size",
+       "v": "6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "best-power-stations-power-outage",
+   "title": "Best Portable Power Stations for Power Outages",
+   "dek": "How many watt-hours you need to keep a fridge, Wi-Fi and phones running, and which units recharge from solar fastest.",
+   "category": "power-stations",
+   "date": "2026-12-24",
+   "image": "/img/power-stations.jpg",
+   "image_alt": "Portable power station with folding solar panels in a backyard",
+   "spec_keys": [
+    "Capacity",
+    "AC output",
+    "Weight"
+   ],
+   "intro": [
+    "Sample intro. For a power cut, capacity in watt-hours tells you how long, and continuous AC output tells you what you can plug in at once."
+   ],
+   "picks": [
+    {
+     "name": "Sample pick: 1,000 Wh LiFePO4 station",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best overall",
+     "price": "$499",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Capacity",
+       "v": "1,024 Wh"
+      },
+      {
+       "k": "AC output",
+       "v": "1,800 W"
+      },
+      {
+       "k": "Weight",
+       "v": "11.5 kg"
+      }
+     ]
+    },
+    {
+     "name": "Sample pick: 2,000 Wh station",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best for a full fridge day",
+     "price": "$999",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Capacity",
+       "v": "2,048 Wh"
+      },
+      {
+       "k": "AC output",
+       "v": "2,400 W"
+      },
+      {
+       "k": "Weight",
+       "v": "22 kg"
+      }
+     ]
+    },
+    {
+     "name": "Sample pick: 300 Wh compact station",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best budget",
+     "price": "$179",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Capacity",
+       "v": "288 Wh"
+      },
+      {
+       "k": "AC output",
+       "v": "300 W"
+      },
+      {
+       "k": "Weight",
+       "v": "3.6 kg"
+      }
+     ]
+    },
+    {
+     "name": "Sample pick: station with 800 W solar input",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Fastest solar recharge",
+     "price": "$749",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Capacity",
+       "v": "1,536 Wh"
+      },
+      {
+       "k": "AC output",
+       "v": "2,000 W"
+      },
+      {
+       "k": "Weight",
+       "v": "17 kg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "best-solar-shed-kits",
+   "title": "Best Solar Panel Kits for a Backyard Shed",
+   "dek": "Panels, controller and battery sized for lights, a radio and a few power tools – without an electrician.",
+   "category": "panels-diy",
+   "date": "2026-12-23",
+   "image": "/img/panels-diy.jpg",
+   "image_alt": "Solar panels on the roof of a wooden backyard shed",
+   "spec_keys": [
+    "Panel power",
+    "Battery",
+    "Controller"
+   ],
+   "intro": [
+    "Sample intro. A shed kit needs three numbers to line up: panel watts, battery capacity and a controller that can handle both."
+   ],
+   "picks": [
+    {
+     "name": "Sample pick: 200 W kit with PWM controller",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best overall",
+     "price": "$289",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Panel power",
+       "v": "200 W"
+      },
+      {
+       "k": "Battery",
+       "v": "100 Ah"
+      },
+      {
+       "k": "Controller",
+       "v": "20 A"
+      }
+     ]
+    },
+    {
+     "name": "Sample pick: 100 W starter kit",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best budget",
+     "price": "$119",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Panel power",
+       "v": "100 W"
+      },
+      {
+       "k": "Battery",
+       "v": "—"
+      },
+      {
+       "k": "Controller",
+       "v": "10 A"
+      }
+     ]
+    },
+    {
+     "name": "Sample pick: 400 W kit with inverter",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Best for power tools",
+     "price": "$649",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Panel power",
+       "v": "400 W"
+      },
+      {
+       "k": "Battery",
+       "v": "200 Ah"
+      },
+      {
+       "k": "Controller",
+       "v": "40 A MPPT"
+      }
+     ]
+    },
+    {
+     "name": "Sample pick: plug-and-play 100 W kit",
+     "brand": null,
+     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "best_for": "Easiest install",
+     "price": "$199",
+     "merchant": "Amazon",
+     "url": "#",
+     "image": null,
+     "rating": null,
+     "reviews": null,
+     "specs": [
+      {
+       "k": "Panel power",
+       "v": "100 W"
+      },
+      {
+       "k": "Battery",
+       "v": "50 Ah"
+      },
+      {
+       "k": "Controller",
+       "v": "built-in"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
