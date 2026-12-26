@@ -2,8 +2,13 @@
  "site": {
   "name": "Solar Tools & Gadgets",
   "url": "https://solartoolsandgadgets.com",
-  "sample": true,
-  "topics_done": []
+  "sample": false,
+  "topics_done": [
+   "best portable power station for power outages",
+   "best solar path lights for a front yard",
+   "best solar power bank for hiking"
+  ],
+  "updated": "2026-12-26"
  },
  "categories": [
   {
@@ -49,493 +54,452 @@
  ],
  "guides": [
   {
-   "slug": "best-solar-power-banks-hiking",
-   "title": "Best Solar Power Banks for Hiking, by Trip Length",
-   "dek": "What a 10,000 and a 25,000 mAh bank really give you on the trail, and why the panel on top matters less than you think.",
+   "slug": "best-solar-power-bank-for-hiking",
+   "title": "Best Solar Power Banks for Hiking: What Specs Matter",
+   "dek": "Most hikers need a 10,000–20,000 mAh bank; the solar panel on it adds far less than the label suggests.",
    "category": "solar-chargers",
    "date": "2026-12-26",
-   "image": "/img/solar-chargers.jpg",
-   "image_alt": "Solar charger on a hiking backpack in the Sierra Nevada",
+   "image": "/img/guides/best-solar-power-bank-for-hiking.jpg",
+   "image_alt": "Solar power bank clipped to a hiking backpack on a sunny mountain trail",
+   "intro": [
+    "On the trail, a power bank has a simple job: keep a phone, GPS watch, headlamp and maybe a satellite messenger alive between towns or trailheads. A solar power bank adds a backup way to top up, but it is a slow trickle charger, not a replacement for charging at home before you leave. Think of the panel as insurance on a multi-day trip.",
+    "Read capacity in watt-hours, not just mAh. Most banks list mAh at 3.7 V cell voltage, but you receive less at the 5 V output after conversion losses, often around 60–70 percent of the label. A 10,000 mAh bank is about 37 Wh on paper and typically refills a modern phone roughly two times. Weight matters as much as capacity, since every ounce is carried for miles.",
+    "Be skeptical of built-in solar panels. Small panels on a bank are often rated at 1–5 W under perfect lab sun, and real output with clouds, tree cover, heat and a swinging pack is a fraction of that. Filling a large bank that way can take several days. For real solar gains, a separate foldable panel plus a standard bank usually beats an all-in-one. Also check water resistance (IP rating), whether the bank supports pass-through charging, and USB-C output if you carry newer devices."
+   ],
    "spec_keys": [
     "Capacity",
     "Solar input",
     "Weight"
    ],
-   "intro": [
-    "Sample intro. Guides on this site start from the numbers: how much a power bank stores, how fast it refills from the sun and what it adds to your pack.",
-    "A built-in panel on a power bank is a trickle, not a charger. For multi-day trips the capacity of the battery decides how many phone charges you get."
-   ],
    "picks": [
     {
-     "name": "Sample pick: 20,000 mAh solar power bank",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "name": "BLAVOR Solar Power Bank 10,000mAh Wireless",
+     "brand": "BLAVOR",
+     "why": "A sensible all-rounder for day hikes: 10,000 mAh is enough for roughly two to three phone charges, and the wireless pad saves carrying a cable. Treat the built-in solar panel as a trickle top-up on sunny breaks, not a way to refill the bank, because small panels deliver far less than their rating and almost nothing under cloud. Owners rate it 4.2 out of 5 across a very large review base.",
      "best_for": "Best overall",
-     "price": "$39",
+     "query": "solar power bank 10000mAh waterproof hiking",
+     "price": "$35.99",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
-     "specs": [
-      {
-       "k": "Capacity",
-       "v": "20,000 mAh"
-      },
-      {
-       "k": "Solar input",
-       "v": "2.5 W"
-      },
-      {
-       "k": "Weight",
-       "v": "430 g"
-      }
-     ]
-    },
-    {
-     "name": "Sample pick: 10,000 mAh slim solar bank",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
-     "best_for": "Best ultralight",
-     "price": "$25",
-     "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
+     "url": "https://www.amazon.com/dp/B07PHJ8X7Z?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-power-bank-for-hiking-1.jpg",
+     "rating": 4.2,
+     "reviews": 48400,
      "specs": [
       {
        "k": "Capacity",
        "v": "10,000 mAh"
-      },
-      {
-       "k": "Solar input",
-       "v": "1.5 W"
-      },
-      {
-       "k": "Weight",
-       "v": "220 g"
       }
      ]
     },
     {
-     "name": "Sample pick: 26,800 mAh bank + 21 W panel",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
-     "best_for": "Best for multi-day trips",
-     "price": "$89",
+     "name": "INIU 10000mAh 45W PD Power Bank",
+     "brand": "INIU",
+     "why": "This is a conventional compact power bank with 45W USB-C PD output, and it is well reviewed at 4.6 out of 5. It does not have solar charging, so it doesn't suit this guide's ultralight solar slot. It works well as an everyday or travel charger, charging from the wall before you leave.",
+     "best_for": "Best ultralight",
+     "query": "ultralight power bank 10000mAh under 7 oz",
+     "price": "$22.48",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
+     "url": "https://www.amazon.com/dp/B0DC9PV394?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-power-bank-for-hiking-2.jpg",
+     "rating": 4.6,
+     "reviews": 26100,
      "specs": [
       {
        "k": "Capacity",
-       "v": "26,800 mAh"
-      },
-      {
-       "k": "Solar input",
-       "v": "21 W"
-      },
-      {
-       "k": "Weight",
-       "v": "1.1 kg"
+       "v": "10,000 mAh"
       }
      ]
     },
     {
-     "name": "Sample pick: 15,000 mAh rugged bank",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
-     "best_for": "Best budget",
-     "price": "$22",
+     "name": "BLAVOR Solar Power Bank 20,000mAh Wireless",
+     "brand": "BLAVOR",
+     "why": "Choose this for weekend trips where you need several phone charges or a smartwatch top-up along the way. At 20,000 mAh, a bank this size takes a long time to refill from a small built-in panel, so charge it fully from the wall before you go and use the solar cell only as a backup. Expect a bulkier, heavier pack than the 10,000 mAh version.",
+     "best_for": "Best high capacity",
+     "query": "20000mAh solar power bank rugged",
+     "price": "$49.99",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
+     "url": "https://www.amazon.com/dp/B0FC23PCH4?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-power-bank-for-hiking-3.jpg",
+     "rating": 4.3,
+     "reviews": 5500,
+     "specs": [
+      {
+       "k": "Capacity",
+       "v": "20,000 mAh"
+      }
+     ]
+    },
+    {
+     "name": "Solar Power Bank 48000mAh Wireless Charger",
+     "brand": null,
+     "why": "The 48,000 mAh figure is big, but at $69.99 it is not a budget pick. A bank this large will be heavy on the trail, and a small onboard panel would take many days of strong sun to refill it. It makes more sense for car camping or base camp than for a hiking pack.",
+     "best_for": "Best budget",
+     "query": "cheap solar power bank 10000mAh",
+     "price": "$69.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0F4DLKXJB?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-power-bank-for-hiking-4.jpg",
+     "rating": 4.2,
+     "reviews": 6300,
+     "specs": [
+      {
+       "k": "Capacity",
+       "v": "48,000 mAh"
+      }
+     ]
+    },
+    {
+     "name": "BigBlue 28W Solar Panel Charger",
+     "brand": "BigBlue",
+     "why": "If you want real solar charging, a dedicated foldable panel beats the tiny cells on most solar power banks. This one is rated 28W with dual USB-C and USB-A outputs. Real output will usually fall below that rating, especially in haze, in winter, or at a poor angle, but it can still refill a power bank over a day of sun. Pair it with a regular high-capacity bank for multi-day trips.",
+     "best_for": "Best for real solar charging",
+     "query": "foldable solar panel 10W USB for backpacking",
+     "price": "$84.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B01EXWCPLC?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-power-bank-for-hiking-5.jpg",
+     "rating": 4.3,
+     "reviews": 10000,
+     "specs": [
+      {
+       "k": "Solar input",
+       "v": "28 W"
+      }
+     ]
+    },
+    {
+     "name": "NESTOUT 15000mAh Rugged Waterproof Power Bank",
+     "brand": "NESTOUT",
+     "why": "This is a tough outdoor bank with IP67 waterproofing, shock resistance and 32W USB-C PD fast charging, and owners rate it 4.5 out of 5. It is a conventional bank rather than a solar model, so it falls outside this guide. It suits hikers who want durability and fast charging and will recharge from the wall or a separate panel.",
+     "best_for": "Best rugged and waterproof",
+     "query": "IP67 waterproof shockproof solar power bank",
+     "price": "$66.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0BX3512CY?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-power-bank-for-hiking-6.jpg",
+     "rating": 4.5,
+     "reviews": 2100,
      "specs": [
       {
        "k": "Capacity",
        "v": "15,000 mAh"
-      },
+      }
+     ]
+    },
+    {
+     "name": "50000mAh Solar Power Bank 22.5W Wireless",
+     "brand": null,
+     "why": "A 50,000 mAh bank with 22.5W output can recharge several devices, and owners rate it 4.5 out of 5. It is a large, heavy format better suited to car camping or a basecamp than a hiking pack. Any onboard solar cell would take many days of full sun to make a dent in a battery this size.",
+     "best_for": "Best with built-in flashlight",
+     "query": "solar power bank with flashlight and carabiner",
+     "price": "$69.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0H7J4QTX9?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-power-bank-for-hiking-7.jpg",
+     "rating": 4.5,
+     "reviews": 1700,
+     "specs": [
       {
-       "k": "Solar input",
-       "v": "2 W"
-      },
+       "k": "Capacity",
+       "v": "50,000 mAh"
+      }
+     ]
+    },
+    {
+     "name": "UGREEN 10000mAh Magnetic Power Bank 20W",
+     "brand": "UGREEN",
+     "why": "This is a magnetic 10,000 mAh bank with 20W USB-C PD, which is a good match for a recent iPhone. It is not a solar model, so it doesn't fit this guide. It suits commuting and travel, where wall charging is always available.",
+     "best_for": "Best fast charging",
+     "query": "USB-C PD 20W power bank 10000mAh compact",
+     "price": "$49.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0CH33F5P2?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-power-bank-for-hiking-8.jpg",
+     "rating": 4.4,
+     "reviews": 20600,
+     "specs": [
       {
-       "k": "Weight",
-       "v": "320 g"
+       "k": "Capacity",
+       "v": "10,000 mAh"
       }
      ]
     }
    ]
   },
   {
-   "slug": "best-solar-path-lights",
-   "title": "Best Solar Path Lights That Last All Night",
-   "dek": "Lumens, runtime and battery size compared, so the path is still lit at 3 a.m. in November.",
+   "slug": "best-solar-path-lights-front-yard",
+   "title": "Best Solar Path Lights for a Front Yard Walkway",
+   "dek": "Look past the lumen claims: a path light needs roughly 10 to 30 real lumens and a panel big enough to last the night.",
    "category": "solar-lights",
-   "date": "2026-12-25",
-   "image": "/img/solar-lights.jpg",
-   "image_alt": "Solar path lights along a garden path at dusk",
-   "spec_keys": [
-    "Brightness",
-    "Runtime",
-    "Pack size"
-   ],
+   "date": "2026-12-26",
+   "image": "/img/guides/best-solar-path-lights-front-yard.jpg",
+   "image_alt": "Solar path lights glowing along a front walkway at dusk",
    "intro": [
-    "Sample intro. Most solar path lights die by midnight in winter. The battery and the panel size decide that, not the lumen number on the box."
+    "A front-yard path light has a simple job: mark the edge of a walkway or bed so people can see where to step, and make the house look welcoming at dusk. It is not a floodlight. Most good path lights are a soft wash of light spaced every 6 to 8 feet, so the spec that matters is how consistently they glow through the night, not how bright they look in a product photo.",
+    "Read lumens with some skepticism. Box numbers are often peak or LED-chip figures, while real output at the lens, after the diffuser, is lower. For path lighting, 10 to 30 lumens per fixture is plenty, and anything advertised in the hundreds usually belongs to a spotlight or a security light. Runtime claims are typically measured on a full charge in summer sun. Look for the battery capacity (mAh and chemistry, ideally LiFePO4 or a decent NiMH/Li-ion cell), the panel size, and whether the light dims or switches modes late at night to stretch the charge.",
+    "Placement matters as much as specs. A front yard shaded by a porch, trees or the house itself can cut charging dramatically, so a light with a separate remote panel or a larger built-in panel may beat a prettier one. Also check the IP rating (IP65 or higher for rain and sprinklers), stake material (metal outlasts thin plastic), and whether the battery is replaceable, since that is usually what fails first."
+   ],
+   "spec_keys": [
+    "Lumens",
+    "Runtime",
+    "Battery"
    ],
    "picks": [
     {
-     "name": "Sample pick: warm white path lights",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "name": "BEAU JARDIN 8-Pack Stainless Steel Solar Path Lights",
+     "brand": "BEAU JARDIN",
+     "why": "This is the pick for a front walkway where you want a sturdy, upscale stainless steel and glass look. An 8-pack covers a typical entry path with even spacing, and owners rate it 4.4 out of 5 across more than 18,000 reviews. At about $6.23 per light it costs more than the bulk sets, which buys a more durable-looking build.",
      "best_for": "Best overall",
-     "price": "$46",
+     "query": "solar path lights outdoor waterproof 8 pack",
+     "price": "$49.83",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
-     "specs": [
-      {
-       "k": "Brightness",
-       "v": "50 lm"
-      },
-      {
-       "k": "Runtime",
-       "v": "10 h"
-      },
-      {
-       "k": "Pack size",
-       "v": "8"
-      }
-     ]
+     "url": "https://www.amazon.com/dp/B07Q373V1V?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-path-lights-front-yard-1.jpg",
+     "rating": 4.4,
+     "reviews": 18100,
+     "specs": []
     },
     {
-     "name": "Sample pick: 200 lm landscape spots",
+     "name": "12-Pack 4.6-Inch Cold White Solar Ground Lights",
      "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
-     "best_for": "Brightest",
-     "price": "$59",
-     "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
-     "specs": [
-      {
-       "k": "Brightness",
-       "v": "200 lm"
-      },
-      {
-       "k": "Runtime",
-       "v": "8 h"
-      },
-      {
-       "k": "Pack size",
-       "v": "4"
-      }
-     ]
-    },
-    {
-     "name": "Sample pick: 12-pack stake lights",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "why": "At $29.98 for 12 lights, this works out to roughly $2.50 each, the lowest cost per light in this guide. The low 4.6-inch profile gives a subtle cool-white marker glow along a walkway edge rather than a tall, bright stake. It suits buyers who want to outline a long path cheaply. Solar output will dip on cloudy days, so give each light open sky.",
      "best_for": "Best budget",
-     "price": "$29",
+     "query": "cheap solar pathway lights 12 pack",
+     "price": "$29.98",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
-     "specs": [
-      {
-       "k": "Brightness",
-       "v": "15 lm"
-      },
-      {
-       "k": "Runtime",
-       "v": "8 h"
-      },
-      {
-       "k": "Pack size",
-       "v": "12"
-      }
-     ]
+     "url": "https://www.amazon.com/dp/B07VPTBXXL?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-path-lights-front-yard-2.jpg",
+     "rating": 4.4,
+     "reviews": 14600,
+     "specs": []
     },
     {
-     "name": "Sample pick: lights with remote panel",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
-     "best_for": "Best for shady yards",
-     "price": "$54",
+     "name": "DenicMic 10-Pack Warm White Solar Pathway Lights",
+     "brand": "DenicMic",
+     "why": "A 10-pack at $24.69 comes to about $2.47 per light, enough to line both sides of a typical front walkway. The warm white LEDs give a soft, welcoming glow that flatters brick, stone and plantings. Owners rate it 4.4 out of 5 across more than 11,000 reviews.",
+     "best_for": "Best stainless steel build",
+     "query": "stainless steel solar path lights outdoor",
+     "price": "$24.69",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
-     "specs": [
-      {
-       "k": "Brightness",
-       "v": "40 lm"
-      },
-      {
-       "k": "Runtime",
-       "v": "12 h"
-      },
-      {
-       "k": "Pack size",
-       "v": "6"
-      }
-     ]
+     "url": "https://www.amazon.com/dp/B0C1Z6P1QG?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-path-lights-front-yard-3.jpg",
+     "rating": 4.4,
+     "reviews": 11100,
+     "specs": []
+    },
+    {
+     "name": "NYMPHY 4-Pack Warm White Solar Path Lights",
+     "brand": "NYMPHY",
+     "why": "This is the choice for a short walkway or an entry accent where a warm, inviting glow matters more than coverage. Four lights at $31.99 cost more per light than the larger sets, so it suits small spaces rather than long runs. Warm white tones blend well with porch lighting and look natural next to foliage.",
+     "best_for": "Best warm white glow",
+     "query": "warm white solar pathway lights outdoor",
+     "price": "$31.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0BG9X6FYP?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-path-lights-front-yard-4.jpg",
+     "rating": 4.3,
+     "reviews": 18500,
+     "specs": []
+    },
+    {
+     "name": "10-Pack Stainless Steel Solar Stake Lights, Cool White",
+     "brand": null,
+     "why": "These stainless steel stake lights add a clean, modern look to a pathway, garden or driveway edge. Ten lights for $23.99 gives plenty of spacing flexibility, and the cool white output reads crisp against dark mulch or pavers. Owners rate them 4.5 out of 5.",
+     "best_for": "Best decorative style",
+     "query": "decorative solar lanterns path lights for walkway",
+     "price": "$23.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B09W1WL9T8?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-path-lights-front-yard-5.jpg",
+     "rating": 4.5,
+     "reviews": 9300,
+     "specs": []
+    },
+    {
+     "name": "DenicMic 10-Pack Cool White Solar Pathway Lights",
+     "brand": "DenicMic",
+     "why": "At $22.79 for 10 lights, this is a low-cost way to light a whole walkway with a crisp cool white tone. In regions with short winter days, closely spaced lights help make up for the limited charge from weak winter sun. Keep the panels clear of snow and shade. Owners rate it 4.4 out of 5 across more than 11,000 reviews.",
+     "best_for": "Best for cold climates",
+     "query": "solar path lights for snow and cold weather",
+     "price": "$22.79",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B09W9H1V63?tag=campervanfinds-20",
+     "image": "/img/products/best-solar-path-lights-front-yard-6.jpg",
+     "rating": 4.4,
+     "reviews": 11100,
+     "specs": []
     }
    ]
   },
   {
-   "slug": "best-power-stations-power-outage",
+   "slug": "best-portable-power-station-power-outages",
    "title": "Best Portable Power Stations for Power Outages",
-   "dek": "How many watt-hours you need to keep a fridge, Wi-Fi and phones running, and which units recharge from solar fastest.",
+   "dek": "Match watt-hours to what you must keep running: a fridge needs roughly 1,000 Wh for a night, a phone and router far less.",
    "category": "power-stations",
-   "date": "2026-12-24",
-   "image": "/img/power-stations.jpg",
-   "image_alt": "Portable power station with folding solar panels in a backyard",
+   "date": "2026-12-26",
+   "image": "/img/guides/best-portable-power-station-power-outages.jpg",
+   "image_alt": "Portable power station powering a lamp and router in a dark home during an outage",
+   "intro": [
+    "An outage is a different job from a camping trip. You are not charging a phone once; you are trying to keep a short list of essentials running for hours or days: a router, phones, a few lights, maybe a CPAP, a medical device or a refrigerator. Start by writing that list down, with each item's wattage and how many hours you need it. Multiply watts by hours and you get the watt-hours (Wh) you must store.",
+    "Read three numbers honestly. Capacity in Wh is your fuel tank, and about 10 to 15 percent is lost to inverter and conversion, so a 1,000 Wh unit delivers closer to 850 to 900 Wh to your devices. Continuous AC output in watts decides what you can plug in at all. Many fridges, space heaters and power tools also need a surge rating well above their running watts, so check the startup draw. Ignore peak or surge figures when judging sustained load. Avoid comparing mAh on small power banks with Wh, since mAh depends on voltage.",
+    "Solar input matters for multi-day outages, but treat the rated number as a ceiling. Real panels in typical sun deliver perhaps half to two-thirds of their label, and the station's input limit caps what it accepts. Also look at battery chemistry (LiFePO4 generally lasts more charge cycles), whether the unit can charge from a wall outlet quickly, and whether it has a UPS or pass-through mode so it can sit plugged in and switch over when the grid drops. Weight is the final tradeoff: bigger capacity is heavy, and you may need to move it."
+   ],
    "spec_keys": [
     "Capacity",
     "AC output",
-    "Weight"
-   ],
-   "intro": [
-    "Sample intro. For a power cut, capacity in watt-hours tells you how long, and continuous AC output tells you what you can plug in at once."
+    "Solar input"
    ],
    "picks": [
     {
-     "name": "Sample pick: 1,000 Wh LiFePO4 station",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
-     "best_for": "Best overall",
-     "price": "$499",
+     "name": "Jackery Explorer 1000 v2",
+     "brand": "Jackery",
+     "why": "This is the all-rounder for households that want one station to cover a typical outage. At 1024Wh it can keep a router, lights and device charging going for a day or more, and it can run larger appliances for shorter stretches. The LiFePO4 battery holds up to many more charge cycles than older lithium-ion packs, which suits a unit that mostly sits ready for storms, and owners rate it 4.7 out of 5.",
+     "best_for": "Best overall for outages",
+     "query": "portable power station 1000Wh LiFePO4 2000W",
+     "price": "$559.00",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
+     "url": "https://www.amazon.com/dp/B0D7PPG25F?tag=campervanfinds-20",
+     "image": "/img/products/best-portable-power-station-power-outages-1.jpg",
+     "rating": 4.7,
+     "reviews": 3800,
      "specs": [
       {
        "k": "Capacity",
-       "v": "1,024 Wh"
-      },
-      {
-       "k": "AC output",
-       "v": "1,800 W"
-      },
-      {
-       "k": "Weight",
-       "v": "11.5 kg"
+       "v": "1024Wh"
       }
      ]
     },
     {
-     "name": "Sample pick: 2,000 Wh station",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
-     "best_for": "Best for a full fridge day",
-     "price": "$999",
+     "name": "EcoFlow Delta 3 1024Wh 1800W",
+     "brand": "EcoFlow",
+     "why": "The 1800W rating gives a refrigerator's compressor enough headroom for its startup surge, which is where smaller stations fail. The 1024Wh battery won't run a fridge for days, but it can carry one through many hours, and it works well if you plan to run the fridge in cycles. Pair it with solar if the outage could stretch on, and expect real panel output to fall below the rating on cloudy days.",
+     "best_for": "Best for keeping a fridge running",
+     "query": "portable power station 2000Wh for refrigerator home backup",
+     "price": "$629.00",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
+     "url": "https://www.amazon.com/dp/B0DCBYMC9D?tag=campervanfinds-20",
+     "image": "/img/products/best-portable-power-station-power-outages-2.jpg",
+     "rating": 4.6,
+     "reviews": 1400,
      "specs": [
       {
        "k": "Capacity",
-       "v": "2,048 Wh"
+       "v": "1024Wh"
       },
       {
        "k": "AC output",
-       "v": "2,400 W"
-      },
-      {
-       "k": "Weight",
-       "v": "22 kg"
+       "v": "1800W"
       }
      ]
     },
     {
-     "name": "Sample pick: 300 Wh compact station",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
+     "name": "Jackery Explorer 300 Portable Power Station",
+     "brand": "Jackery",
+     "why": "This is the pick for a small, dependable backup that won't strain the budget. 292Wh is enough to recharge phones several times, power a router, and run a few LED lights through an evening. It won't handle big appliances. With more than 11,500 reviews at 4.6 out of 5, it is one of the most widely owned small stations.",
      "best_for": "Best budget",
-     "price": "$179",
+     "query": "portable power station 300Wh",
+     "price": "$289.00",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
+     "url": "https://www.amazon.com/dp/B082TMBYR6?tag=campervanfinds-20",
+     "image": "/img/products/best-portable-power-station-power-outages-3.jpg",
+     "rating": 4.6,
+     "reviews": 11500,
      "specs": [
       {
        "k": "Capacity",
-       "v": "288 Wh"
-      },
-      {
-       "k": "AC output",
-       "v": "300 W"
-      },
-      {
-       "k": "Weight",
-       "v": "3.6 kg"
+       "v": "292Wh"
       }
      ]
     },
     {
-     "name": "Sample pick: station with 800 W solar input",
+     "name": "500W Portable Power Station, 519.48Wh",
      "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
-     "best_for": "Fastest solar recharge",
-     "price": "$749",
+     "why": "This suits a basic outage kit for phones, a Wi-Fi router and a few lights. The 519.48Wh capacity is roughly double that of the 250-300Wh class, so these low-draw items can run well into a second day. The 500W AC limit rules out space heaters, kettles and similar heating appliances, and it is priced for people who only need the essentials.",
+     "best_for": "Best for phones, router and lights",
+     "query": "small portable power station 500Wh pure sine wave",
+     "price": "$249.99",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
+     "url": "https://www.amazon.com/dp/B09ZKT5FQZ?tag=campervanfinds-20",
+     "image": "/img/products/best-portable-power-station-power-outages-4.jpg",
+     "rating": 4.3,
+     "reviews": 3200,
      "specs": [
       {
        "k": "Capacity",
-       "v": "1,536 Wh"
+       "v": "519.48Wh"
       },
       {
        "k": "AC output",
-       "v": "2,000 W"
-      },
-      {
-       "k": "Weight",
-       "v": "17 kg"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "best-solar-shed-kits",
-   "title": "Best Solar Panel Kits for a Backyard Shed",
-   "dek": "Panels, controller and battery sized for lights, a radio and a few power tools – without an electrician.",
-   "category": "panels-diy",
-   "date": "2026-12-23",
-   "image": "/img/panels-diy.jpg",
-   "image_alt": "Solar panels on the roof of a wooden backyard shed",
-   "spec_keys": [
-    "Panel power",
-    "Battery",
-    "Controller"
-   ],
-   "intro": [
-    "Sample intro. A shed kit needs three numbers to line up: panel watts, battery capacity and a controller that can handle both."
-   ],
-   "picks": [
-    {
-     "name": "Sample pick: 200 W kit with PWM controller",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
-     "best_for": "Best overall",
-     "price": "$289",
-     "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
-     "specs": [
-      {
-       "k": "Panel power",
-       "v": "200 W"
-      },
-      {
-       "k": "Battery",
-       "v": "100 Ah"
-      },
-      {
-       "k": "Controller",
-       "v": "20 A"
+       "v": "500W (peak 1000W)"
       }
      ]
     },
     {
-     "name": "Sample pick: 100 W starter kit",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
-     "best_for": "Best budget",
-     "price": "$119",
+     "name": "EnginStar 300W 296Wh Power Station",
+     "brand": "EnginStar",
+     "why": "This is a low-cost option for a CPAP or other small, low-wattage medical device. A CPAP without a heated humidifier draws modest power, so 296Wh can cover a night's sleep, and the 300W AC limit fits that kind of load. Equipment that is life-sustaining or draws more than 300W needs a larger station.",
+     "best_for": "Best for medical devices and CPAP",
+     "query": "portable power station for CPAP with UPS function",
+     "price": "$166.99",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
+     "url": "https://www.amazon.com/dp/B0FJD7LCY4?tag=campervanfinds-20",
+     "image": "/img/products/best-portable-power-station-power-outages-5.jpg",
+     "rating": 4.2,
+     "reviews": 2000,
      "specs": [
       {
-       "k": "Panel power",
-       "v": "100 W"
+       "k": "Capacity",
+       "v": "296Wh"
       },
       {
-       "k": "Battery",
-       "v": "—"
-      },
-      {
-       "k": "Controller",
-       "v": "10 A"
+       "k": "AC output",
+       "v": "300W"
       }
      ]
     },
     {
-     "name": "Sample pick: 400 W kit with inverter",
+     "name": "300W Power Station with 60W Solar Panel",
      "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
-     "best_for": "Best for power tools",
-     "price": "$649",
+     "why": "This is a starter bundle for people who want to recharge during an outage rather than rely on stored power alone. A 60W panel will deliver less than its rating in real conditions, especially in winter or under cloud, so expect it to top up phones, a router and lights rather than carry heavy loads. The 300W AC ceiling keeps it to small electronics.",
+     "best_for": "Best for multi-day outages",
+     "query": "portable power station with solar panel bundle 100W",
+     "price": "$237.47",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
+     "url": "https://www.amazon.com/dp/B0CHFM3V8Q?tag=campervanfinds-20",
+     "image": "/img/products/best-portable-power-station-power-outages-6.jpg",
+     "rating": 4.2,
+     "reviews": 2300,
      "specs": [
       {
-       "k": "Panel power",
-       "v": "400 W"
+       "k": "AC output",
+       "v": "300W"
       },
       {
-       "k": "Battery",
-       "v": "200 Ah"
-      },
-      {
-       "k": "Controller",
-       "v": "40 A MPPT"
+       "k": "Solar input",
+       "v": "60W panel included"
       }
      ]
     },
     {
-     "name": "Sample pick: plug-and-play 100 W kit",
-     "brand": null,
-     "why": "Sample text. The first pipeline run replaces this guide with real products, real prices and notes written from each product's listing.",
-     "best_for": "Easiest install",
-     "price": "$199",
+     "name": "Anker 521 Portable Power Station 256Wh",
+     "brand": "Anker",
+     "why": "",
+     "best_for": "Best lightweight grab-and-go",
+     "query": "lightweight portable power station 250Wh USB-C PD",
+     "price": "$259.99",
      "merchant": "Amazon",
-     "url": "#",
-     "image": null,
-     "rating": null,
-     "reviews": null,
+     "url": "https://www.amazon.com/dp/B09FF46FQ9?tag=campervanfinds-20",
+     "image": "/img/products/best-portable-power-station-power-outages-7.jpg",
+     "rating": 4.4,
+     "reviews": 3100,
      "specs": [
       {
-       "k": "Panel power",
-       "v": "100 W"
+       "k": "Capacity",
+       "v": "256Wh"
       },
       {
-       "k": "Battery",
-       "v": "50 Ah"
-      },
-      {
-       "k": "Controller",
-       "v": "built-in"
+       "k": "AC output",
+       "v": "300W (peak 600W)"
       }
      ]
     }
