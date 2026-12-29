@@ -6,9 +6,10 @@
   "topics_done": [
    "best portable power station for power outages",
    "best solar path lights for a front yard",
-   "best solar power bank for hiking"
+   "best solar power bank for hiking",
+   "best solar powered security camera"
   ],
-  "updated": "2026-12-26"
+  "updated": "2026-12-29"
  },
  "categories": [
   {
@@ -578,6 +579,169 @@
       {
        "k": "AC output",
        "v": "300 W (peak 600 W)"
+      }
+     ],
+     "specs_checked": true
+    }
+   ]
+  },
+  {
+   "slug": "best-solar-powered-security-camera",
+   "title": "Best Solar Powered Security Cameras: What Specs Matter",
+   "dek": "Panel size matters less than you think: look for a camera that runs on about 1 hour of sun per day.",
+   "category": "solar-gadgets",
+   "date": "2026-12-29",
+   "image": "/img/guides/best-solar-powered-security-camera.jpg",
+   "image_alt": "Solar powered security camera with attached panel mounted on a backyard shed",
+   "intro": [
+    "A solar security camera makes sense where there is no outlet: a detached garage, a barn, a gate at the end of a driveway, a cabin or a job site. The panel does not run the camera directly. It tops up a built-in battery, so the real question is whether the battery can ride out several cloudy days and whether the panel can refill it in the sun you actually get.",
+    "Read panel watts with some skepticism. A rated 3 to 5 W panel only hits that number in direct, well-angled light, and a shaded eave, winter sun or a dusty surface can cut it by half or more. Battery capacity in mAh is more useful when you compare cameras, but check the voltage too. Then look at how the maker defines battery life, because it usually assumes only a few triggered clips a day. A busy driveway drains it much faster than a quiet backyard.",
+    "Connectivity and storage are just as important as power. Wi-Fi cameras need a strong signal at the mounting spot, while cellular models cost more and add a data plan but work where there is no router. Check whether recordings go to a microSD card, the cloud with a subscription, or both. Also check night vision type, resolution, field of view and whether the panel is detachable on a cable, so you can mount the camera in the shade and the panel in the sun."
+   ],
+   "spec_keys": [
+    "Battery",
+    "Panel watts",
+    "Connectivity"
+   ],
+   "picks": [
+    {
+     "name": "2K Pan/Tilt Solar WiFi Security Camera",
+     "brand": null,
+     "why": "This is a good first solar camera for most homes. It combines 2K video, 360° pan/tilt, a spotlight, two-way audio and a siren, and you can store footage on an SD card or in the cloud. At $34.98 with about 11,000 reviews and a 4.3 out of 5 rating, it's a low-risk way to start. Because it runs on WiFi, mount it where your router's signal is still strong.",
+     "best_for": "Best overall",
+     "query": "solar powered security camera wireless outdoor 2K",
+     "price": "$34.98",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0F7R7Y4HF?tag=solartoolsandgadgets07-20",
+     "image": "/img/products/best-solar-powered-security-camera-1.jpg",
+     "rating": 4.3,
+     "reviews": 11000,
+     "specs": [
+      {
+       "k": "Connectivity",
+       "v": "WiFi"
+      }
+     ],
+     "specs_checked": true
+    },
+    {
+     "name": "SEHMUA 2K Solar Security Camera",
+     "brand": "SEHMUA",
+     "why": "This is a budget pick for one entry point, such as a front door or side gate. It records at 2K, which is enough to read a delivery label or recognize a face at close range. A small solar panel won't keep up with heavy recording in a shady spot or a dark winter. Aim the panel south with a clear view of the sky, and a camera like this stays topped up with moderate activity.",
+     "best_for": "Best budget",
+     "query": "cheap solar security camera outdoor wifi",
+     "price": "$35.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0BY8KN5CG?tag=solartoolsandgadgets07-20",
+     "image": "/img/products/best-solar-powered-security-camera-2.jpg",
+     "rating": 4.3,
+     "reviews": 4700,
+     "specs": [],
+     "specs_checked": true
+    },
+    {
+     "name": "4G LTE Cellular Solar Security Camera",
+     "brand": null,
+     "why": "This one is for places with no WiFi at all: a cabin, a remote gate, a field or a job site. The built-in SIM means it talks to the cellular network directly, so your router's range doesn't matter. Cellular cameras spend more power on the radio, so give the solar panel unobstructed sun. Signal strength at the mounting spot also matters more than anything else you can tune.",
+     "best_for": "Best for no Wi-Fi (cellular)",
+     "query": "4G LTE solar security camera outdoor no wifi",
+     "price": "$32.39",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0HD7GVSB6?tag=solartoolsandgadgets07-20",
+     "image": "/img/products/best-solar-powered-security-camera-3.jpg",
+     "rating": 4.3,
+     "reviews": 11000,
+     "specs": [
+      {
+       "k": "Battery",
+       "v": "9,000 mAh"
+      },
+      {
+       "k": "Connectivity",
+       "v": "4G LTE cellular, built-in SI"
+      }
+     ],
+     "specs_checked": true
+    },
+    {
+     "name": "SEHMUA 2K Solar Camera 2-Pack, Pan/Tilt",
+     "brand": "SEHMUA",
+     "why": "This two-camera pack suits houses with more than one blind spot, such as the front and back or both sides of a driveway. Each camera pans and tilts through 360°, and the pair costs $79.99. It also adds color night vision, a PIR motion alarm and two-way audio. Two overlapping views cover more ground than a single camera, and each unit needs its own sunny, WiFi-reachable spot.",
+     "best_for": "Best for wide coverage",
+     "query": "solar security camera pan tilt 360 outdoor",
+     "price": "$79.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0CKW5WK3X?tag=solartoolsandgadgets07-20",
+     "image": "/img/products/best-solar-powered-security-camera-4.jpg",
+     "rating": 4.3,
+     "reviews": 3400,
+     "specs": [
+      {
+       "k": "Battery",
+       "v": "6000 milliamp_hours"
+      },
+      {
+       "k": "Connectivity",
+       "v": "WiFi"
+      }
+     ],
+     "specs_checked": true
+    },
+    {
+     "name": "aosu 3K 5MP Solar PTZ Security Camera",
+     "brand": "aosu",
+     "why": "This is for buyers who want more detail than 2K gives, from a 3K, 5MP sensor. The 360° PTZ head with smart tracking follows movement across a yard instead of staring at one fixed frame. At $139.99 it costs noticeably more than the entry models, so it makes sense for a main yard or driveway view. Higher resolution and motorized tracking both draw more power, so place the panel in full sun.",
+     "best_for": "Best for color night vision",
+     "query": "solar security camera color night vision spotlight",
+     "price": "$139.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0CLJCZLJN?tag=solartoolsandgadgets07-20",
+     "image": "/img/products/best-solar-powered-security-camera-5.jpg",
+     "rating": 4.2,
+     "reviews": 3500,
+     "specs": [
+      {
+       "k": "Connectivity",
+       "v": "2.4Ghz Wi-Fi"
+      }
+     ],
+     "specs_checked": true
+    },
+    {
+     "name": "ANSQUE 4-Camera Solar Security System",
+     "brand": "ANSQUE",
+     "why": "This is a whole-property kit for anyone who would rather buy one system than four separate cameras. At $299.99 you get four solar-powered cameras, and owners rate it 4.5 out of 5. That works out to roughly $75 per camera, which is competitive with buying single units. Plan each camera's position around where its panel gets sun, since one shaded spot can leave a camera underpowered.",
+     "best_for": "Best no-subscription option",
+     "query": "solar security camera local storage sd card no subscription",
+     "price": "$299.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0D7Z97Q48?tag=solartoolsandgadgets07-20",
+     "image": "/img/products/best-solar-powered-security-camera-6.jpg",
+     "rating": 4.5,
+     "reviews": 1300,
+     "specs": [],
+     "specs_checked": true
+    },
+    {
+     "name": "eufy Security SoloCam E42 4K Solar Camera",
+     "brand": "eufy",
+     "why": "This is a good fit for a driveway or front yard where you want sharp 4K detail on faces and license plates. AI facial recognition helps it tell familiar people from strangers, so you get fewer pointless alerts. At $99.99 it sits in the middle of the price range, and owners rate it 4.2 out of 5. Mount it high with a clear view of the sky and no obstructions between it and the area you want to cover.",
+     "best_for": "Best for driveways and long range",
+     "query": "solar security camera long range driveway motion detection",
+     "price": "$99.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0FP2FKZ5Z?tag=solartoolsandgadgets07-20",
+     "image": "/img/products/best-solar-powered-security-camera-7.jpg",
+     "rating": 4.2,
+     "reviews": 1600,
+     "specs": [
+      {
+       "k": "Battery",
+       "v": "44.3 W-h"
+      },
+      {
+       "k": "Connectivity",
+       "v": "Wi-Fi"
       }
      ],
      "specs_checked": true
